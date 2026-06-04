@@ -1,0 +1,62 @@
+.sasi{
+    font-weight: 800;
+    font-size: 150px;
+    margin-bottom: 0px;
+    font-weight: bolder;
+   
+}
+.tpg{
+    color: rgb(218, 71, 71);
+    font-size: 50px;
+    margin-top: 0px;
+}
+.logo{
+    font-size: 35px;
+}
+.adhar{
+    background-color: green;
+     width: 900px;
+    color: yellow;
+    font-size: 40PX;
+    padding-top: 15px;
+    padding-right: 500px;
+   margin-bottom: 0;
+   padding-left: 20px;
+
+}
+.num{
+    color: white;
+}
+.side{
+    font-size: 30px;
+    background-color: rgb(160, 213, 160);
+    color: darkblue;
+    font-weight: 900;
+    width: 1400px;
+    margin-top: 0;
+    padding-left: 20px;
+}
+
+
+.roll{
+    font-size: 50px;
+}
+.principal{
+    color: black;
+    font-weight: bolder;
+}
+
+.border{
+    border: 5px solid black;
+    border-width: 40px;
+}
+.autonomous{
+    font-size: 50px;
+}
+.auto{
+    font-size: 50px;
+    color: rgb(101, 167, 189);
+}
+.adjust{
+    margin-top: 500px;
+}

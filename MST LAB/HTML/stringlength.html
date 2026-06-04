@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>string length</title>
+    <style>
+        body{
+            background-color: black;
+        }
+        .div1{
+            margin-top: 500px;
+            font-size: 70px;
+            background-color: bisque;
+            margin: 500px;
+            padding-top: 100px;
+            padding-bottom: 100px;
+        }
+        .inp1{
+            font-size: 50px;
+            
+        }
+    </style>
+    <script>
+      function stringlength(){
+        let a=document.querySelector('.inp1').value;
+       
+        document.write("string length is "+a.length);
+
+      }
+    </script>
+</head>
+<body>
+    <center>
+        <div class="div1">
+            <label for="string">string : </label>
+            <input type="text" placeholder="enter here" class="inp1"><br><br>
+            <button onclick="stringlength()" class="inp1">show length</button>
+        </div>
+    </center>
+</body>
+</html>

@@ -1,0 +1,65 @@
+.hotel{
+    text-align: center;
+    background-color: darkred;
+    color: white;
+    padding-top: 35px;
+    padding-bottom: 35px;
+}
+body{
+    background-color: black;
+}
+.veg{
+    background-color: green;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+.nonveg{
+    background-color: yellow;
+    color: black;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+table{
+    color: white;
+    font-size: 70px;
+}
+h1{
+    color: white;
+
+}
+h2{
+    color: white;
+}
+.nonon{
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 8px;
+    padding-right: 8px;
+    background-color: green;
+    color: white;
+    font-size: large;
+}
+.non{
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 8px;
+    padding-right: 8px;
+    background-color: yellow;
+    color: black;
+    font-size: large;
+}
+.beverages{
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 8px;
+    padding-right: 8px;
+    background-color: rgb(1, 185, 247);
+    color: white;
+    font-size: large;
+}
+.bev{
+    color: white;
+    background-color: rgb(1, 185, 247);
+    padding-bottom: 15px;
+    padding-top: 15px;
+}

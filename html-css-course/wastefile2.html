@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input{
+            height: 70px;
+            font-size: 50px;
+            
+        }
+        .pp{
+            display: block;
+            height: 90px;
+            width: 190px;
+            cursor: pointer;
+            margin-top: 30px;
+            font-size: 50px;
+            position: relative;
+        }
+       img{
+        height: 90px;
+       }
+       .pp .search{
+        opacity: 0;
+       }
+       .pp:hover .search{
+        position: absolute;
+        font-size: 20px;
+        background-color: green;
+        color: white;
+        bottom: -45px;
+        right: 0px;
+        opacity: 1;
+       }
+       
+    </style>
+</head>
+<body>
+    <input type="text" placeholder="search">
+    <input type="text" placeholder="Search">
+    <div >
+        <button class="pp"><img src="youtube image 1.webp" alt=""><div class="search">search</div></button>
+        
+    </div>
+   
+</body>
+</html>

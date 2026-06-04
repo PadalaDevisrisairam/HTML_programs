@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .grid-container {
+            display: grid;
+            grid-template-columns: 200px 75px;
+            gap: 10px;
+            background-color: antiquewhite;
+        }
+        .container1{
+            display: grid;
+            grid-template-columns: 200px 75px;
+        }
+        .container2{
+            margin-top: 10px;
+            display: grid;
+            grid-template-columns: 50px 1fr 75px;
+            
+        }
+
+        .container3{
+            margin-top: 10px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            row-gap: 10px;
+            column-gap: 20px;
+        }
+
+        .container4{
+            margin-top: 10px;
+            display: grid;
+            grid-template-rows: 100px 100px;
+            row-gap: 30px;
+
+        }
+
+        button{
+            background-color: yellow;
+            transition: 5s;
+        }
+
+        button:hover{
+            background-color: red;
+        }
+    </style>
+</head>
+
+<body>
+        <div class="container1">
+            <div style="background-color: bisque;">
+                <p style="margin: 0px; padding: 10px;">200px</p>
+                
+            </div>
+            <div style="background-color: rebeccapurple; color: white; margin: 0px;">
+                <p style="margin: 0px; padding: 10px;">75px</p>
+            </div>
+        </div>
+
+
+
+
+        <div class="container2">
+            <div style="background-color: bisque;">
+                <p style="margin: 0px; padding: 10px;">200px</p>
+                
+            </div>
+            <div style="background-color: rebeccapurple; color: white; margin: 0px;">
+                <p style="margin: 0px; padding: 10px;">75px</p>
+            </div>
+
+            <div style="background-color: bisque;">
+                <p style="margin: 0px; padding: 10px;">200px</p>
+                
+            </div>
+        </div>
+
+
+
+        <div class="container3">
+            <div style="background-color: bisque;">
+                <p style="margin: 0px; padding: 10px;">200px</p>
+                
+            </div>
+            <div style="background-color: rebeccapurple; color: white; margin: 0px;">
+                <p style="margin: 0px; padding: 10px;">75px</p>
+            </div>
+
+            <div style="background-color: bisque;">
+                <p style="margin: 0px; padding: 10px;">200px</p>
+                
+            </div>
+            <div style="background-color: rebeccapurple; color: white; margin: 0px;">
+                <p style="margin: 0px; padding: 10px;">75px</p>
+            </div>
+
+            <div style="background-color: rebeccapurple; color: white;">
+                <p style="margin: 0px; padding: 10px;">200px</p>
+                
+            </div>
+            <div style="background-color: bisque;  margin: 0px;">
+                <p style="margin: 0px; padding: 10px;">75px</p>
+            </div>
+
+            <div style="background-color: rebeccapurple;  color: white;">
+                <p style="margin: 0px; padding: 10px;">200px</p>
+                
+            </div>
+            <div style="background-color: bisque;  margin: 0px;">
+                <p style="margin: 0px; padding: 10px;">75px</p>
+            </div>
+
+
+
+            <div class="container4">
+                <div style="background-color: bisque;">
+                    <p style="margin: 0px; padding: 10px;">200px</p>
+                    
+                </div>
+                <div style="background-color: rebeccapurple; color: white; margin: 0px;">
+                    <p style="margin: 0px; padding: 10px;">75px</p>
+                </div>
+
+                <div style="background-color: rebeccapurple; color: white; margin: 0px;">
+                    <p style="margin: 0px; padding: 10px;">75px</p>
+                </div>
+
+                <div style="background-color: bisque;">
+                    <p style="margin: 0px; padding: 10px;">200px</p>
+                    
+                </div>
+            </div>
+
+
+            
+        </div>
+
+        <button>register</button>
+</body>
+
+</html>

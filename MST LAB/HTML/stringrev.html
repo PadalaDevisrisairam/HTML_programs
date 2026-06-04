@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>string reverse</title>
+        <style>
+            body{
+                background-color: rgb(116, 200, 228);
+            }
+            .div1{
+                margin-top: 500px;
+                border: solid;
+                border-width: 10px;
+                border-color: white;
+                margin-left: 600px;
+                margin-right: 600px;
+                padding-top: 300px;
+                padding-bottom: 300px;
+                margin-bottom: 300px;
+                font-size: 30px;
+                background-color: bisque;
+            }
+            #inp1{
+                font-size: 30px;
+            }
+            .showreverse{
+                font-size: 30px;
+            }
+            #inp2{
+                font-size: 30px;
+            }
+        </style>
+        <script>
+            function reverse()
+            {
+                let str1=document.querySelector(".inp1").value;
+                document.querySelector(".inp2").value = str1.split("").reverse().join("");
+            }
+        </script>
+    </head>
+    <body>
+        <center>
+            <div class="div1">
+                <label for="inp1">string:&nbsp;</label>
+                <input type="text" id="inp1" placeholder="enter string" class="inp1"><br><br><br>
+                <button class="showreverse" onclick="reverse()">show reverse</button><br><br>
+                <label for="inp2">reversed string : &nbsp;</label>
+                <input type="text" id="inp2" class="inp2">
+            </div>
+        </center>
+    </body>
+</html>

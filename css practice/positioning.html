@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .fixed{
+            width:40px;
+            position: fixed;
+            margin: 0px;
+            background-color: rgb(237, 7, 7);
+            color: white;
+            bottom: 0;
+            top: 0;
+            left: 0;
+            z-index: 1;
+        }
+        .div1{
+            
+            background: antiquewhite;
+            height: 500px;
+            position: relative;
+            left: 50 px;
+            border: 3px solid black;
+            
+            
+        }
+        .paragraph{
+            position: absolute;
+            top: 70px;
+        }
+    </style>
+</head>
+<body>
+    
+        <div class="fixed">
+            fixed
+        </div>
+        <div class="div1">
+            <p class="paragraph">hello</p>
+        </div>
+        <button>register</button>
+    
+</body>
+</html>

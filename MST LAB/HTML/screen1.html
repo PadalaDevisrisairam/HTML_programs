@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="password.css">
+        <script>
+            function validateCredentials() {
+                var username = document.querySelector('input[placeholder="User Name"]').value;
+                var password = document.querySelector('input[placeholder="password"]').value;
+                var loginButton = document.querySelector('.login');
+                if(username === '22K61A05C0')
+                {
+                    if (username === password) 
+                    {
+                        loginButton.style.display = 'block';
+                    } 
+                    else 
+                    {
+                        loginButton.style.display = 'none';
+                    }
+                }
+                
+            }
+
+            function showMessage() {
+                alert('click ok to view your id card');
+            }
+        </script>
+    </head>
+    <body>
+        <div class="adjust">
+        <center>
+        <div>
+            <input type="text" placeholder="Name" class="space">
+        </div>
+        <div>
+            <input type="text" placeholder="email-id" class="space">
+        </div>
+        <div>
+            <input type="text" placeholder="User Name" class="space">
+        </div>
+        <div>
+            <input type="password" placeholder="password" oninput="validateCredentials()" class="space">
+        </div>
+        <div class="forgotpassword">
+            <label><input type="checkbox">remember me</label>
+            <a href="#" class="forgotpassword" > fogot password</a>
+        </div>
+        <div class="forgotpassword">
+            <a href="duplicateid.html"><button class="login" style="display:none;" onclick="showMessage()">login</button></a>
+        </div>
+    </center>
+</div>
+    </body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="password.css">
+        <script>
+            function validateCredentials() {
+                var password = document.querySelector('input[placeholder="password"]').value;
+                var conformpassword = document.querySelector('input[placeholder="conformpassword"]').value;
+                var loginButton = document.querySelector('.submit');
+                    if (conformpassword === password) 
+                    {
+                        submitButton.style.display = 'block';
+                    } 
+                    else 
+                    {
+                        alert('password and conform password');
+                    }
+
+                
+            }
+
+            function showMessage() {
+                alert('click ok to view your id card');
+            }
+        </script>
+    </head>
+    <body>
+        <div class="adjust">
+        <center>
+            <h1 class="sign-up">SIGN-UP</h1>
+        <div>
+            <input type="text" placeholder="Name" class="space">
+        </div>
+        <div>
+            <input type="text" placeholder="email-id" class="space">
+        </div>
+        <div>
+            <input type="text" placeholder="mobile-no" class="space">
+        </div>
+        <div>
+            <input type="text" placeholder="password" class="space">
+        </div>
+        <div>
+            <input type="password" placeholder="conform password" oninput="validateCredentials()" class="space">
+        </div>
+        <BUTTON class="submit" style="background-color: green; color: white; font-size: 75px; cursor: pointer; border: none; border-radius: 5px; padding: 15px;">SUBMIT</BUTTON>
+    </center>
+</div>
+    </body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            dom project
+        </title>
+        <style>
+            button{
+                font-size: 100px;
+                margin-top: 500px;
+                margin-left: 50px;
+                cursor: pointer;
+            }
+            p{
+                font-size: 100px;
+            }
+        </style>
+        <script>
+            let obj={
+                cart : 0
+            }
+            function show(){
+                document.querySelector('.result').innerHTML=`the quantity is ${obj.cart}`;
+            }
+            function show2(){
+                obj.cart += 2;
+                show();
+            }
+            function show3(){
+                obj.cart += 1;
+                show();
+            }
+            function show4(){
+                obj.cart += 3;
+                show();
+            }
+            function show5(){
+                obj.cart += 5;
+                show();
+            }
+            function show6(){
+                obj.cart -= 1;
+                show();
+            }
+            function show7(){
+                obj.cart -= 2;
+                show();
+            }
+            function show8(){
+                obj.cart -= 3;
+                show();
+            }
+        </script>
+    </head>
+    <body>
+        <center>
+        <button onclick="show()">Show Quantity</button>
+        <button onclick="show3()">Add to Cart</button>
+        <button onclick="show2()">+2</button>
+        <button onclick="show4()">+3</button>
+        <button onclick="show5()">+5</button>
+        <button onclick="show6()">Remove from cart</button>
+        <button onclick="show7()">-2</button>
+        <button onclick="show8()">-3</button>
+        <p class="result" ></p>
+    </center>
+    </body>
+</html>

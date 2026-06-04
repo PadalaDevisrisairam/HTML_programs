@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="pregistration.css">
+        <script src="pregistration.js"></script>
+    </head>
+    <body>
+    <div style="margin-top: 750px;">
+        <center><h1 style="font-size: 100px;">LOGIN FORM</h1>
+        <input id="email2" style="font-size: 100px; margin-top: 80px;" type="text" placeholder="email-id :"><br>
+        <input id="password2" style="font-size: 100px; margin-top: 80px;" type="password" placeholder="password"></center>
+        <center><button class="button" id="login" onclick="
+        if(document.getElementById('email2').value === '' || document.getElementById('password2').value === '')
+        {
+            alert('please enter the datails');
+        }
+        else
+        {
+            var pos=0;
+            for(var i=0;i<object.a1.length;i++)
+            {
+                if(object.a2[i]===document.getElementById('email2').value && object.a1[i]===document.getElementById('password2').value)
+                {
+                    var login=document.getElementById('login');
+                    login.style.display = 'block';
+                    window.location.href='pdashboard.html';
+                    break;
+                }
+                pos+=1;
+                
+            }
+            /*for(var i=0;i<object.a1.length;i++)
+            {
+                if(object.a2[i]===document.getElementById('email2').value)
+                {
+                    alert('your password is wrong');
+                }
+            }*/
+
+            if(pos === object.a1.length)
+            {
+                alert('you dont have account .  to create pls sign-up');
+                var login=document.getElementById('login');
+                login.style.display='none';
+                var click=document.getElementById('click');
+                click.style.display = 'none';
+            }
+            else {
+                alert('your password is correct');
+            }
+        }
+        
+        
+        " >LOGIN</button></center>
+        <a id="click" href="pdashboard.html">click here to go to dashboard</a>
+        <center><a href="pregistration.html"><button class="button">SIGN-UP</button></a></center>
+    </div>
+    </body>
+</html>
